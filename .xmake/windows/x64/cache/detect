@@ -1,0 +1,62 @@
+{
+    find_program_msvc_arch_x64_plat_windows_checktoolcc = {
+        ["cl.exe"] = [[G:\MSVC\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\cl.exe]]
+    },
+    find_program = {
+        ["cl.exe"] = [[G:\MSVC\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\cl.exe]],
+        ["G:\\MSVC\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe"] = [[g:\msvc\vc\tools\msvc\14.44.35207\bin\hostx64\x64\cl.exe]],
+        ["G:\\MSVC\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\link.exe"] = [[g:\msvc\vc\tools\msvc\14.44.35207\bin\hostx64\x64\link.exe]],
+        dotnet = false,
+        nim = false,
+        ["G:/Program Files (x86)/Windows Kits/10/bin/10.0.28000.0/x64/rc.exe"] = "g:/program files (x86)/windows kits/10/bin/10.0.28000.0/x64/rc.exe",
+        zig = false
+    },
+    ["detect.sdks.find_dotnet"] = {
+        dotnet = false
+    },
+    find_program_msvc_arch_x64_plat_windows_checktoolld = {
+        ["link.exe"] = [[G:\MSVC\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\link.exe]]
+    },
+    find_program_msvc_arch_x64_plat_windows_checktoolcxx = {
+        ["cl.exe"] = [[G:\MSVC\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\cl.exe]]
+    },
+    ["core.tools.rc.has_flags"] = {
+        ["g:/program files (x86)/windows kits/10/bin/10.0.28000.0/x64/rc.exe_"] = {
+            ["-g1"] = true,
+            ["-y"] = true,
+            ["-q"] = true,
+            ["-r"] = true,
+            ["-fo"] = true,
+            ["-sl"] = true,
+            ["-x"] = true,
+            ["-w"] = true,
+            ["-v"] = true,
+            ["-u"] = true,
+            ["-ln"] = true,
+            ["-c"] = true,
+            ["-d"] = true,
+            ["-fm"] = true,
+            ["-n"] = true,
+            ["-g"] = true,
+            ["-g2"] = true,
+            ["-gn"] = true,
+            ["-8"] = true,
+            ["-l"] = true,
+            ["-i"] = true,
+            ["-nologo"] = true
+        }
+    },
+    ["lib.detect.has_flags"] = {
+        ["windows_x64_g:\\msvc\\vc\\tools\\msvc\\14.44.35207\\bin\\hostx64\\x64\\cl.exe__cxx_cxflags_-nologo_/Zc:wchar_t"] = true,
+        ["windows_x64_g:\\msvc\\vc\\tools\\msvc\\14.44.35207\\bin\\hostx64\\x64\\cl.exe__cxx_cxflags_-nologo_/W3"] = true,
+        ["windows_x64_g:\\msvc\\vc\\tools\\msvc\\14.44.35207\\bin\\hostx64\\x64\\link.exe__ld_ldflags_-nologo -dynamicbase -nxcompat -machine:x64_/NODEFAULTLIB:libcmt.lib"] = false,
+        ["windows_x64_g:\\msvc\\vc\\tools\\msvc\\14.44.35207\\bin\\hostx64\\x64\\cl.exe__cxx_cxflags_-nologo_-FS -Fd"] = true,
+        ["windows_x64_g:\\msvc\\vc\\tools\\msvc\\14.44.35207\\bin\\hostx64\\x64\\cl.exe__cxx_cxflags_-nologo_/Zc:forScope"] = true,
+        ["windows_x64_g:\\msvc\\vc\\tools\\msvc\\14.44.35207\\bin\\hostx64\\x64\\link.exe__ld_ldflags_-nologo -dynamicbase -nxcompat -machine:x64_/NODEFAULTLIB:libcmtd.lib"] = true,
+        ["windows_x64_g:\\msvc\\vc\\tools\\msvc\\14.44.35207\\bin\\hostx64\\x64\\cl.exe__cxx__-nologo_-Od"] = true,
+        ["windows_x64_g:/program files (x86)/windows kits/10/bin/10.0.28000.0/x64/rc.exe__mrc_mrcflags__-nologo"] = true,
+        ["windows_x64_g:\\msvc\\vc\\tools\\msvc\\14.44.35207\\bin\\hostx64\\x64\\cl.exe__cxx_cxflags_-nologo_/EHsc"] = true,
+        ["windows_x64_g:\\msvc\\vc\\tools\\msvc\\14.44.35207\\bin\\hostx64\\x64\\cl.exe__cxx_cxflags_-nologo_cl_sourceDependencies"] = true,
+        ["windows_x64_g:\\msvc\\vc\\tools\\msvc\\14.44.35207\\bin\\hostx64\\x64\\cl.exe__cxx_cxflags_-nologo_/utf-8"] = true
+    }
+}

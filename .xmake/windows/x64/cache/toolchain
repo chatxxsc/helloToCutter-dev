@@ -1,0 +1,139 @@
+{
+    fpc_arch_x64_plat_windows = {
+        __global = true,
+        __checked = true,
+        plat = "windows",
+        arch = "x64"
+    },
+    yasm_arch_x64_plat_windows = {
+        __global = true,
+        __checked = true,
+        plat = "windows",
+        arch = "x64"
+    },
+    cuda_arch_x64_plat_windows = {
+        __global = true,
+        __checked = true,
+        plat = "windows",
+        arch = "x64"
+    },
+    go_arch_x64_plat_windows = {
+        __global = true,
+        __checked = true,
+        plat = "windows",
+        arch = "x64"
+    },
+    dotnet_arch_x64_plat_windows = {
+        __global = true,
+        __checked = false,
+        plat = "windows",
+        arch = "x64"
+    },
+    rust_arch_x64_plat_windows = {
+        __global = true,
+        __checked = true,
+        plat = "windows",
+        arch = "x64"
+    },
+    nim_arch_x64_plat_windows = {
+        __global = true,
+        __checked = false,
+        plat = "windows",
+        arch = "x64"
+    },
+    tool_target_helloToCutter_windows_x64_cxx = {
+        toolchain_info = {
+            plat = "windows",
+            name = "msvc",
+            arch = "x64",
+            cachekey = "msvc_arch_x64_plat_windows"
+        },
+        toolname = "cl",
+        program = [[G:\MSVC\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\cl.exe]]
+    },
+    gfortran_arch_x64_plat_windows = {
+        __global = true,
+        __checked = true,
+        plat = "windows",
+        arch = "x64"
+    },
+    nasm_arch_x64_plat_windows = {
+        __global = true,
+        __checked = true,
+        plat = "windows",
+        arch = "x64"
+    },
+    clang_arch_x64_plat_windows = {
+        __global = true,
+        arch = "x64",
+        plat = "windows"
+    },
+    tool_target_helloToCutter_windows_x64_cc = {
+        toolchain_info = {
+            plat = "windows",
+            name = "msvc",
+            arch = "x64",
+            cachekey = "msvc_arch_x64_plat_windows"
+        },
+        toolname = "cl",
+        program = [[G:\MSVC\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\cl.exe]]
+    },
+    tool_target_helloToCutter_windows_x64_mrc = {
+        toolname = "rc",
+        program = "G:/Program Files (x86)/Windows Kits/10/bin/10.0.28000.0/x64/rc.exe"
+    },
+    swift_arch_x64_plat_windows = {
+        __global = true,
+        __checked = true,
+        plat = "windows",
+        arch = "x64"
+    },
+    msvc_arch_x64_plat_windows = {
+        vcvars = {
+            UniversalCRTSdkDir = [[G:\MSVC\Windows Kits\10]],
+            VCInstallDir = [[G:\MSVC\VC]],
+            LIB = [[G:\MSVC\VC\Tools\MSVC\14.44.35207\lib\x64;G:\MSVC\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64;G:\MSVC\Windows Kits\10\Lib\10.0.26100.0\ucrt\x64;G:\MSVC\Windows Kits\10\Lib\10.0.26100.0\um\x64]],
+            VCToolsVersion = "14.44.35207",
+            WindowsSDKVersion = "10.0.26100.0",
+            BUILD_TOOLS_ROOT = "G:/MSVC",
+            VCToolsInstallDir = [[G:\MSVC\VC\Tools\MSVC\14.44.35207]],
+            PATH = [[G:\MSVC\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64;G:\MSVC\Windows Kits\10\bin\10.0.26100.0;G:\MSVC\Windows Kits\10\bin\10.0.26100.0\ucrt;c:\Users\admin\.vscode\extensions\vadimcn.vscode-lldb-1.12.1\bin;E:\Program Files\VMware\bin\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\dotnet\;G:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\xmake;C:\Users\admin\miniconda3;C:\Users\admin\miniconda3\Library\mingw-w64\bin;C:\Users\admin\miniconda3\Library\usr\bin;C:\Users\admin\miniconda3\Library\bin;C:\Users\admin\miniconda3\Scripts;C:\Users\admin\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\admin\AppData\Local\Programs\Python\Python311\;C:\Users\admin\AppData\Local\Microsoft\WindowsApps;C:\Users\admin\AppData\Roaming\npm;C:\Program Files\Java\jdk-21\bin;E:\Program Files\Antigravity\bin;C:\Users\admin\AppData\Local\Programs\Fiddler;c:\Users\admin\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand]],
+            VSCMD_ARG_HOST_ARCH = "x64",
+            WindowsSdkVerBinPath = [[G:\MSVC\Windows Kits\10\bin\10.0.26100.0]],
+            VSInstallDir = "G:/MSVC",
+            UCRTVersion = "10.0.26100.0",
+            BUILD_TOOLS_BIN = [[G:\MSVC\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64;G:\MSVC\Windows Kits\10\bin\10.0.26100.0;G:\MSVC\Windows Kits\10\bin\10.0.26100.0\ucrt]],
+            VSCMD_ARG_TGT_ARCH = "x64",
+            WindowsSdkDir = [[G:\MSVC\Windows Kits\10]],
+            WindowsSdkBinPath = [[G:\MSVC\Windows Kits\10\bin]],
+            INCLUDE = [[G:\MSVC\VC\Tools\MSVC\14.44.35207\include;G:\MSVC\VC\Tools\MSVC\14.44.35207\atlmfc\include;G:\MSVC\Windows Kits\10\Include\10.0.26100.0\ucrt;G:\MSVC\Windows Kits\10\Include\10.0.26100.0\shared;G:\MSVC\Windows Kits\10\Include\10.0.26100.0\um;G:\MSVC\Windows Kits\10\Include\10.0.26100.0\winrt;G:\MSVC\Windows Kits\10\Include\10.0.26100.0\cppwinrt]],
+            ExtensionSdkDir = [[G:\MSVC\Windows Kits\10\ExtensionSdkDir]]
+        },
+        vcarchs = {
+            "x64",
+            "x86"
+        },
+        arch = "x64",
+        vs_sdkver = "10.0.26100.0",
+        __checked = ref("msvc_arch_x64_plat_windows", "vcvars"),
+        __global = true,
+        plat = "windows",
+        vs_toolset = "14.44.35207"
+    },
+    tool_target_helloToCutter_windows_x64_ld = {
+        toolchain_info = {
+            plat = "windows",
+            name = "msvc",
+            arch = "x64",
+            cachekey = "msvc_arch_x64_plat_windows"
+        },
+        toolname = "link",
+        program = [[G:\MSVC\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\link.exe]]
+    },
+    zig_arch_x64_plat_windows = {
+        __global = true,
+        __checked = false,
+        plat = "windows",
+        arch = "x64"
+    }
+}

@@ -1,0 +1,12 @@
+{
+    recheck = false,
+    options = {
+        sdk = "G:/MSVC",
+        mode = "debug",
+        arch = "x64",
+        plat = "windows"
+    },
+    mtimes = {
+        ["xmake.lua"] = 1777038962
+    }
+}

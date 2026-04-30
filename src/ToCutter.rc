@@ -1,0 +1,96 @@
+#pragma code_page(65001)
+
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+#include "afxres.h"
+#undef APSTUDIO_READONLY_SYMBOLS
+
+LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_SIMPLIFIED
+
+IDD_TOCUTTER_DIALOG DIALOGEX 0, 0, 627, 354
+STYLE DS_SETFONT | DS_MODALFRAME | WS_MINIMIZEBOX | WS_POPUP | WS_VISIBLE | 
+    WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "ToCutter 6.07"
+FONT 9, "宋体"
+BEGIN
+    CONTROL         "开始", IDC_BTN_START, BUTTON, 
+                    BS_DEFPUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 
+                    424, 303, 51, 24
+    CONTROL         "取消", IDC_BTN_CANCEL, BUTTON, 
+                    BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 
+                    528, 304, 51, 24
+    CONTROL         "", -1, BUTTON, 
+                    BS_GROUPBOX | WS_CHILD | WS_VISIBLE, 
+                    7, 3, 227, 344
+    CONTROL         "端口选择：", 1014, STATIC, 
+                    SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 
+                    55, 35, 41, 8
+    CONTROL         "Progress1", IDC_PROGRESS, "msctls_progress32", 
+                    WS_CHILD | WS_VISIBLE | WS_BORDER, 
+                    254, 337, 366, 10
+    CONTROL         "", IDC_COMBO_PORT, COMBOBOX, 
+                    CBS_DROPDOWN | WS_CHILD | WS_VISIBLE | WS_VSCROLL | WS_TABSTOP, 
+                    104, 33, 61, 43
+    CONTROL         "状态：", 1016, STATIC, 
+                    SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 
+                    57, 74, 33, 8
+    CONTROL         "", IDC_EDIT_STATUS, EDIT, 
+                    ES_LEFT | ES_AUTOHSCROLL | ES_READONLY | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 
+                    97, 74, 82, 12
+    CONTROL         "关闭", IDC_BTN_CLOSE, BUTTON, 
+                    BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 
+                    42, 302, 51, 24
+    CONTROL         "保存PLT文件", IDC_BTN_SAVE_PLT, BUTTON, 
+                    BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 
+                    321, 303, 51, 24
+    CONTROL         "尖角补偿", IDC_CHK_CORNER, BUTTON, 
+                    BS_AUTOCHECKBOX | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 
+                    65, 124, 48, 10
+    CONTROL         "闭合补偿", IDC_CHK_CLOSE, BUTTON, 
+                    BS_AUTOCHECKBOX | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 
+                    65, 158, 48, 10
+    CONTROL         "", IDC_EDIT_CORNER_VAL, EDIT, 
+                    ES_LEFT | ES_AUTOHSCROLL | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_TABSTOP, 
+                    115, 122, 33, 13
+    CONTROL         "mm", -1, STATIC, 
+                    SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 
+                    149, 124, 9, 8
+    CONTROL         "", IDC_EDIT_CLOSE_VAL, EDIT, 
+                    ES_LEFT | ES_AUTOHSCROLL | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_TABSTOP, 
+                    113, 159, 33, 13
+    CONTROL         "mm", -1, STATIC, 
+                    SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 
+                    149, 161, 9, 8
+    CONTROL         "补偿设置", 1017, BUTTON, 
+                    BS_GROUPBOX | BS_CENTER | WS_CHILD | WS_VISIBLE, 
+                    49, 106, 125, 81
+    CONTROL         "关于...", IDC_BTN_ABOUT, BUTTON, 
+                    BS_PUSHBUTTON | WS_CHILD | WS_VISIBLE | WS_TABSTOP, 
+                    141, 302, 58, 24
+    CONTROL         "", IDC_STATIC_FRAME_VIEW, STATIC, 
+                    SS_BLACKFRAME | WS_CHILD | WS_VISIBLE, 
+                    250, 15, 370, 275
+    CONTROL         "原点偏移", 1039, BUTTON, 
+                    BS_GROUPBOX | BS_CENTER | WS_CHILD | WS_VISIBLE, 
+                    49, 204, 124, 75
+    CONTROL         "", IDC_EDIT_OFFSET_X, EDIT, 
+                    ES_LEFT | ES_AUTOHSCROLL | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_TABSTOP, 
+                    90, 225, 44, 13
+    CONTROL         "", IDC_EDIT_OFFSET_Y, EDIT, 
+                    ES_LEFT | ES_AUTOHSCROLL | WS_CHILD | WS_VISIBLE | WS_BORDER | WS_TABSTOP, 
+                    89, 251, 43, 13
+    CONTROL         "mm", -1, STATIC, 
+                    SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 
+                    140, 229, 9, 8
+    CONTROL         "mm", -1, STATIC, 
+                    SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 
+                    140, 253, 9, 8
+    CONTROL         "X:", -1, STATIC, 
+                    SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 
+                    76, 229, 11, 8
+    CONTROL         "Y:", -1, STATIC, 
+                    SS_LEFT | WS_CHILD | WS_VISIBLE | WS_GROUP, 
+                    75, 254, 13, 8
+END

@@ -1,0 +1,11 @@
+[ 10%]: <helloToCutter> compiling.debug build\.gens\helloToCutter\windows\x64\debug\src\pch.h
+[ 21%]: <helloToCutter> compiling.debug src\PltPreviewWnd.cpp
+[ 21%]: <helloToCutter> compiling.debug src\ToCutter.cpp
+[ 21%]: <helloToCutter> compiling.debug src\ToCutterDlg.cpp
+[ 21%]: <helloToCutter> compiling.debug src\ToCutter.rc
+[ 21%]: <helloToCutter> compiling.debug src\PltParser.cpp
+src\PltParser.cpp(77): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+src\PltParser.cpp(122): warning C4996: 'sprintf': This function or variable may be unsafe. Consider using sprintf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+[ 73%]: <helloToCutter> linking.debug helloToCutter.exe
+[100%]: build ok, spent 4.562s
+warning: add_ldflags("/NODEFAULTLIB:libcmt.lib") is ignored, please pass `{force = true}` or call `set_policy("check.auto_ignore_flags", false)` if you want to set it.
