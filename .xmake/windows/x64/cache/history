@@ -1,13 +1,5 @@
 {
     cmdlines = {
-        [[xmake l c:\Users\admin\.vscode\extensions\tboox.xmake-vscode-2.5.5\assets\target_rundir.lua default]],
-        [[xmake l c:\Users\admin\.vscode\extensions\tboox.xmake-vscode-2.5.5\assets\target_runenvs.lua default]],
-        "xmake -r",
-        [[xmake l c:\Users\admin\.vscode\extensions\tboox.xmake-vscode-2.5.5\assets\explorer.lua]],
-        [[xmake l c:\Users\admin\.vscode\extensions\tboox.xmake-vscode-2.5.5\assets\config.lua]],
-        [[xmake l c:\Users\admin\.vscode\extensions\tboox.xmake-vscode-2.5.5\assets\explorer.lua]],
-        [[xmake l c:\Users\admin\.vscode\extensions\tboox.xmake-vscode-2.5.5\assets\explorer.lua]],
-        "xmake build",
         [[xmake lua "C:\\Program Files\\xmake\\modules\\private\\utils\\statistics.lua"]],
         [[xmake lua "C:\\Program Files\\xmake\\actions\\build\\cleaner.lua"]],
         "xmake build",
@@ -64,6 +56,14 @@
         "xmake -r",
         [[xmake l c:\Users\admin\.vscode\extensions\tboox.xmake-vscode-2.5.5\assets\explorer.lua]],
         [[xmake l c:\Users\admin\.vscode\extensions\tboox.xmake-vscode-2.5.5\assets\explorer.lua]],
-        [[xmake l c:\Users\admin\.vscode\extensions\tboox.xmake-vscode-2.5.5\assets\explorer.lua]]
+        [[xmake l c:\Users\admin\.vscode\extensions\tboox.xmake-vscode-2.5.5\assets\explorer.lua]],
+        [[xmake l c:\Users\admin\.vscode\extensions\tboox.xmake-vscode-2.5.5\assets\explorer.lua]],
+        [[xmake l c:\Users\admin\.vscode\extensions\tboox.xmake-vscode-2.5.5\assets\config.lua]],
+        [[xmake l c:\Users\admin\.vscode\extensions\tboox.xmake-vscode-2.5.5\assets\explorer.lua]],
+        [[xmake l c:\Users\admin\.vscode\extensions\tboox.xmake-vscode-2.5.5\assets\config.lua]],
+        [[xmake l c:\Users\admin\.vscode\extensions\tboox.xmake-vscode-2.5.5\assets\explorer.lua]],
+        [[xmake l c:\Users\admin\.vscode\extensions\tboox.xmake-vscode-2.5.5\assets\config.lua]],
+        [[xmake l c:\Users\admin\.vscode\extensions\tboox.xmake-vscode-2.5.5\assets\explorer.lua]],
+        [[xmake l c:\Users\admin\.vscode\extensions\tboox.xmake-vscode-2.5.5\assets\config.lua]]
     }
 }
